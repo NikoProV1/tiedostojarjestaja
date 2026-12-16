@@ -1,0 +1,17 @@
+# Tiedostojärjestäjän asetukset
+# Muokkauksen jälkeen aja ./asenna.sh uudelleen (vain jos muutit seuraa-rivejä; muut muutokset toimivat heti).
+#
+# seuraa: kansio, jota tarkkaillaan (voi olla useita rivejä)
+# kohdekansio: päätteet, jotka siirretään sinne
+# Tiedostot joiden päätettä ei ole listattu, jäävät paikalleen.
+
+seuraa: ~/Downloads
+# seuraa: ~/Desktop
+
+~/Pictures/Lataukset: jpg jpeg png gif heic heif webp avif bmp tif tiff svg ico psd raw cr2 cr3 nef arw dng
+~/Movies/Lataukset: mp4 mov m4v mkv avi webm wmv flv 3gp
+~/Music/Lataukset: mp3 wav flac aac m4a ogg opus aiff aif
+~/Documents/Lataukset: pdf doc docx odt rtf txt md pages xls xlsx ods csv numbers ppt pptx odp key epub
+~/Pelit: rbxl rbxlx rbxm rbxmx mcworld mcpack mcaddon mctemplate mrpack nes sfc smc gb gbc gba nds 3ds n64 z64 v64 gen sms gg wad
+~/Downloads/Asennusohjelmat: dmg pkg mpkg
+~/Downloads/Pakatut: zip rar 7z tar gz tgz bz2 xz
